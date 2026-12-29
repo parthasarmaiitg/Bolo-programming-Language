@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Spyder and editor settings
+.spyproject/
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
