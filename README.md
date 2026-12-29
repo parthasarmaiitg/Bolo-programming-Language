@@ -2,8 +2,6 @@
 
 BOLO is a small, safe calculator language. You can write programs in English, Hindi, or a mix of both.
 
-Test it yourself now: https://bololanguage.edgeone.dev/
-
 ```text
 maan lo x = 5
 Add karo 4+2
@@ -28,7 +26,11 @@ Output:
 - Comparisons: `bada`, `chhota`, `barabar` (or `> < ==`)
 - Loops: `N baar karo ... khatam` and `jab tak ... khatam`
 - Hindi and English keywords
-- Safe by design: a program can only call functions the host allows, and loops have a step limit
+- Lists with indexing, plus `len`, `push`, `pop`, `swap`, and `range`
+- `if` / `else` (`agar` / `warna`), `for` loops, `break` and `continue`
+- Your own functions (`kaam` / `func`), including recursion
+- Comments with `#`
+- Safe by design: a program can only call functions the host allows, and loops and recursion have limits
 
 See the full [language manual](docs/MANUAL.md).
 
@@ -71,6 +73,8 @@ Try the other examples:
 ```bash
 python3 bolo.py examples/hindi.sl
 python3 bolo.py examples/loops.sl
+python3 bolo.py examples/dsa.sl
+python3 bolo.py examples/dsa_hindi.sl
 ```
 
 ## Write your own program
