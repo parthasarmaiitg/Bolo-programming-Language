@@ -2,6 +2,8 @@
 
 BOLO is a small, safe calculator language. You can write programs in English, Hindi, or a mix of both.
 
+Test it yourself now: https://bololanguage.edgeone.dev/
+
 ```text
 maan lo x = 5
 Add karo 4+2
